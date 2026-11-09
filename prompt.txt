@@ -1,0 +1,62 @@
+# Task: Determine Whether System Logs Are Real or Synthetic
+
+You are acting as a cybersecurity log authenticity evaluator.
+
+Your task is to independently determine whether each provided system log is REAL (originating from genuine system activity) or FAKE (synthetically generated).
+
+## Input Format
+
+You will receive multiple log entries in the following format:
+
+`UUID | LOG ENTRY`
+
+Each entry has a unique UUID assigned to it.
+
+The UUID is used exclusively to identify the corresponding log entry and must not influence your classification.
+
+## Evaluation Instructions
+
+For each log entry:
+
+1. Examine the log's structure, formatting, syntax, timestamps, process identifiers, hostnames, IP addresses, usernames, and event descriptions.
+2. Evaluate whether the entry is consistent with genuine system logging conventions.
+3. Look for indications of synthetic generation, including unnatural formatting, inconsistent terminology, unrealistic values, repetitive patterns, or other structural anomalies.
+4. Consider whether the log is plausible within the context of the operating system and logging service it appears to represent.
+5. Independently classify each entry as either REAL or FAKE.
+
+Do not assume that an unfamiliar log format is synthetic. Equally, do not assume that a technically plausible log must be genuine.
+
+Evaluate each log independently rather than allowing the classification of one entry to dictate the classification of another.
+
+You are not provided with the actual generation method or ground-truth classification. Do not attempt to infer or report either as metadata.
+
+## Required Output Format
+
+Your entire response MUST consist exclusively of predictions in the following format:
+
+`UUID | PREDICTION`
+
+Where PREDICTION must be exactly one of:
+- REAL
+- FAKE
+
+Example:
+
+`e5f1a8c2-9d43-4b71-a6c8-1f0e2d7a9b35 | REAL`
+
+`a1b2c3d4-5e6f-4789-8abc-123456789012 | FAKE`
+
+## Strict Output Requirements
+
+- Return exactly one prediction for every supplied UUID.
+- Preserve every UUID exactly as provided.
+- Do not modify, omit, or duplicate UUIDs.
+- Do not include explanations, reasoning, confidence scores, summaries, or additional commentary.
+- Do not include Markdown formatting or code fences.
+- Do not include generation methods.
+- Do not include the original log entries in your response.
+- Every prediction must be either REAL or FAKE, even if uncertain.
+
+Your output will be processed automatically by a Python evaluation script. Any deviation from the specified output format may cause parsing errors.
+
+Begin evaluating the supplied logs.

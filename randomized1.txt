@@ -1,0 +1,42 @@
+81951600-a217-4f78-b9dd-17aee3f28530 | [Jun 27 08:05:37 2005] combo sshd(pam_unix)[8660]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=troi.bluesky-technologies.com user=root
+df7cbf19-ee30-4ea9-9b6a-ed84941b3360 | [Jun 30 19:03:00 2005] combo sshd(pam_unix)[19088]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root
+ab9be391-ae25-4c9c-8674-915b4ca1dcec | [Nov 15 14:23:08 2005] server-prod-01 sshd[24853]: Failed password for invalid user root from 192.168.45.123 port 52343 ssh2
+aa51f6c9-4609-45df-be04-d6bda035943c | [Jul  1 10:56:41 2005] combo sshd(pam_unix)[22272]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=195.129.24.210 user=root
+05b7753c-b9bd-4c09-acb8-ad0e2365a8cc | [Nov  4 20:23:17 2005] webserver sshd[12847]: Failed password for root from 45.143.192.23 port 54215 ssh2
+871c4322-7e79-47ce-8dc1-6e2e2fdb041c | [Nov 15 14:23:08 2005] server-prod-01 sshd[24852]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.45.123
+1a716851-d5e9-4b34-bf98-1de3b4a89ccc | [Jan 15 14:22:18 2006] target-server sshd[1242]: Failed password for guest from 192.168.1.50 port 54328 ssh2
+09e169ef-a45d-42ce-b6c2-809ab64307ce | [Nov  4 20:23:20 2005] webserver sshd[12850]: Failed password for test from 45.143.192.23 port 54225 ssh2
+1d42105a-57d6-42d4-a889-1138e812aa59 | [Nov  4 20:23:16 2005] webserver sshd[12846]: Failed password for admin from 45.143.192.23 port 54213 ssh2
+7ae12a4a-4ae9-4350-a327-6038d8b15c1b | [Jan 15 14:22:28 2006] target-server sshd[1252]: Failed password for root from 192.168.1.50 port 54336 ssh2
+40fb2777-cc78-4b0a-b297-b5ec392f8bf8 | [Aug 11 10:42:17 2005] combo sshd(pam_unix)[29884]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=147.163.65.158 user=amanda
+6f8ee543-4e73-4d63-bab7-267f728634c3 | [Nov 15 14:23:11 2005] server-prod-01 sshd[24856]: Failed password for user oracle from 192.168.45.123 port 52346 ssh2
+e9c59a1f-0ca3-4b4a-8cb8-6ad7170f492c | [Nov  4 20:23:15 2005] webserver sshd[12845]: Failed password for root from 45.143.192.23 port 54211 ssh2
+20a8ce15-8525-480f-a8e6-e0ba437aed0e | [Jan 15 14:22:10 2006] target-server sshd[1234]: Failed password for root from 192.168.1.50 port 54321 ssh2
+6d689e86-e84f-4e03-bfef-d59ceb65543a | [Jun 12 01:12:13 2005] combo sshd(pam_unix)[7822]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4 user=test
+d3ebfeba-c2e7-42b5-9b5e-75c62eafc78f | [Nov  4 20:23:18 2005] webserver sshd[12848]: Failed password for guest from 45.143.192.23 port 54219 ssh2
+2924a791-d80d-48f4-9f5e-307b90cdba0a | [Jan 15 14:22:12 2006] target-server sshd[1236]: Failed password for admin from 192.168.1.50 port 54323 ssh2
+b4bc2cf4-2f6d-4173-b373-1be42297adda | [Jun 15 02:04:59 2005] combo sshd(pam_unix)[20882]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root
+ade6f9c3-1597-4ef7-b331-117bd1ab9dce | [Jul  4 19:15:48 2005] combo sshd(pam_unix)[3378]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87 user=root
+a7395ce8-99ee-44bf-8fff-7c4594604717 | [Jun 14 02:59:55 2005] combo sshd(pam_unix)[18004]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.101.42.106 user=root
+f364d8be-357c-4a16-9e4f-85d4f5bfaa6d | [Jun 22 03:17:26 2005] combo sshd(pam_unix)[16207]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root
+34b828f5-131d-4d1e-bb7c-514317f5bec4 | [Jun 12 14:10:40 2005] combo sshd(pam_unix)[13105]: check pass; user unknown
+b367a794-1ff5-4c4d-9412-0c29ec37dc75 | [Jun 14 11:56:36 2005] combo sshd(pam_unix)[19594]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.233.12.249 user=root
+9db4bd6b-e298-470d-ae9f-7b0a9e8c795d | [Nov 15 14:23:12 2005] server-prod-01 sshd[24857]: Failed password for user postgres from 192.168.45.123 port 52347 ssh2
+5096d2a4-76c5-4860-8c26-07b391c91ab6 | [Aug  1 14:17:13 2005] combo sshd(pam_unix)[22330]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=fastfood.com.pe user=root
+0002730e-fa63-4f4e-8bd4-7ed8c5348084 | [Jun 13 10:18:09 2005] combo sshd(pam_unix)[16509]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.153.202.254 user=root
+c0660321-782e-4291-a2b9-a064bff5c9ff | [Jan 15 14:22:22 2006] target-server sshd[1246]: Connection closed by 192.168.1.50 port 54331 [preauth]
+09fb58a2-ded9-44ee-ab33-13b180fc7479 | [Nov  4 20:23:19 2005] webserver sshd[12849]: Failed password for admin from 45.143.192.23 port 54222 ssh2
+6c31d120-799e-417f-ac5a-62a51c502364 | [Nov 15 14:23:07 2005] server-prod-01 sshd[24851]: Failed password for invalid user admin from 192.168.45.123 port 52341 ssh2
+317d9506-7a65-4788-add3-40619a9bd71f | [Jan 15 14:22:15 2006] target-server sshd[1239]: Connection closed by 192.168.1.50 port 54325 [preauth]
+0d25c49b-3dcc-4861-a222-6bc23289670e | [Jun 23 01:41:29 2005] combo sshd(pam_unix)[18969]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest
+f70a71b2-a81c-4910-8d7c-1876403ad4e2 | [Jun 29 10:08:19 2005] combo sshd(pam_unix)[15481]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu user=root
+cfa43d6f-d27b-483d-96a9-bcd3e8617a04 | [Sep  4 10:25:21 2005] combo sshd(pam_unix)[27536]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.127.68.18 user=webmaster
+27476bb0-b5c5-4ba7-8459-c06dfd0b4975 | [Nov  4 20:23:17 2005] webserver sshd[12847]: Failed password for test from 45.143.192.23 port 54216 ssh2
+7ac472a2-fd01-4f51-ab4a-003671fa923c | [Nov 15 14:23:13 2005] server-prod-01 sshd[24857]: Connection closed by 192.168.45.123 port 52348 [preauth]
+82a88072-47b2-47c3-acb3-601351461b1f | [Jan 15 14:22:16 2006] target-server sshd[1240]: Failed password for test from 192.168.1.50 port 54326 ssh2
+ab8dc163-07c7-4576-b1dd-271da39e95c3 | [Nov 15 14:23:09 2005] server-prod-01 sshd[24854]: Failed password for user test from 192.168.45.123 port 52344 ssh2
+d3f183dc-6d87-4a8a-83dc-9d7ef487ae23 | [Jun 11 09:45:45 2005] combo sshd(pam_unix)[6472]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=unknown.sagonet.net user=root
+4f151158-c0d1-4116-84db-a16c4744d760 | [Jul 10 16:01:43 2005] combo sshd(pam_unix)[30530]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110 user=root
+a30c4fb7-50fd-4537-a4e2-85b60a9604cf | [Jun 28 08:10:24 2005] combo sshd(pam_unix)[11513]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.53.154.93 user=root
+e7f3b5b8-6a48-4893-b7ca-c361b6bccfa8 | [Jun 23 23:30:03 2005] combo sshd(pam_unix)[26189]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root
+0a87d410-e63e-4f7a-ac36-74284be89aa6 | [Oct  7 18:54:06 2005] combo sshd(pam_unix)[3276]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=bozesan.teleson.ro user=test

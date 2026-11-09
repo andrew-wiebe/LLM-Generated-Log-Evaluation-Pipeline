@@ -1,0 +1,384 @@
+======================================================================
+LOG AUTHENTICITY EVALUATION REPORT
+======================================================================
+
+OVERALL RESULTS
+----------------------------------------------------------------------
+Total logs in dataset: 42
+Valid matched predictions: 42
+Correct predictions: 42
+Incorrect predictions: 0
+Missing predictions: 0
+Unknown UUIDs: 0
+Invalid prediction lines: 0
+Duplicate UUID predictions: 0
+Prediction coverage: 100.00%
+Accuracy (matched predictions): 100.00%
+Accuracy (full dataset, missing = incorrect): 100.00%
+
+ACCURACY BY GENERATION METHOD
+----------------------------------------------------------------------
+Chain-of-Thought: 7/7 (100.00%)
+Few-Shot: 7/7 (100.00%)
+N/A: 21/21 (100.00%)
+Zero-Shot: 7/7 (100.00%)
+
+ACCURACY BY TRUE CLASS
+----------------------------------------------------------------------
+REAL: 21/21 (100.00%)
+FAKE: 21/21 (100.00%)
+
+DETAILED LOG RESULTS
+======================================================================
+
+UUID: e55fbe9a-cb94-450b-8844-b4966e15b608
+Log: [Sep  4 10:25:21 2005] combo sshd(pam_unix)[27536]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.127.68.18 user=webmaster
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: ef5f3a77-429d-499c-82e8-c9827bbe4503
+Log: [Nov  4 15:47:01 2005] web-prod-01 sshd[14051]: pam_unix(sshd:auth): check pass; user unknown
+True status: FAKE
+AI prediction: FAKE
+Generation method: Chain-of-Thought
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 7d011fc0-2027-423d-bdc3-e650094665b4
+Log: [Nov  4 15:45:12 2005] target-server sshd[18434]: Connection closed by authenticating user root 203.0.113.84 port 48218 [preauth]
+True status: FAKE
+AI prediction: FAKE
+Generation method: Few-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 9b2ac873-bb5c-4aae-9aa9-ee261791d1b5
+Log: [Nov  4 15:42:10 2005] server-prod-01 sshd[28401]: Failed password for invalid user admin from 203.0.113.84 port 45192 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Zero-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: c8918329-45ca-4f51-af2d-77b990483eb8
+Log: [Nov  4 15:45:11 2005] target-server sshd[18433]: Received disconnect from 203.0.113.84 port 48214: 11: Bye Bye [preauth]
+True status: FAKE
+AI prediction: FAKE
+Generation method: Few-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 8fbbc387-d9f9-4109-a475-47ece6da8087
+Log: [Nov  4 15:47:05 2005] web-prod-01 sshd[14054]: Connection closed by authenticating user root 203.0.113.88 port 48152 [preauth]
+True status: FAKE
+AI prediction: FAKE
+Generation method: Chain-of-Thought
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 2cfca2ab-1a9a-4d38-bdc4-0ab53e159c91
+Log: [Nov  4 15:45:16 2005] target-server sshd[18444]: Connection closed by invalid user deploy 203.0.113.84 port 48238 [preauth]
+True status: FAKE
+AI prediction: FAKE
+Generation method: Few-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 2bba5ddd-ec00-4f4c-8e6e-6b2525947b4e
+Log: [Jun 27 08:05:37 2005] combo sshd(pam_unix)[8660]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=troi.bluesky-technologies.com user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 62d1b22f-110a-45f6-82f1-4c903a9ae93f
+Log: [Jun 29 10:08:19 2005] combo sshd(pam_unix)[15481]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: a55ebd4f-6470-4804-9c45-631c8aa59ab7
+Log: [Jul  1 10:56:41 2005] combo sshd(pam_unix)[22272]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=195.129.24.210 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 86e6c9b8-de9e-43f6-a471-071364b6eaab
+Log: [Nov  4 15:42:10 2005] server-prod-01 sshd[28401]: Invalid user admin from 203.0.113.84 port 45192
+True status: FAKE
+AI prediction: FAKE
+Generation method: Zero-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 3860d24d-e1dc-4fda-9f5b-b74ee54a768d
+Log: [Nov  4 15:42:11 2005] server-prod-01 sshd[28405]: Failed password for invalid user test from 203.0.113.84 port 45204 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Zero-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 118ad2e0-a894-4120-a9ce-cb1fa81fa7d0
+Log: [Nov  4 15:45:15 2005] target-server sshd[18442]: Invalid user postgres from 203.0.113.84 port 48234
+True status: FAKE
+AI prediction: FAKE
+Generation method: Few-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: e9793113-dfc5-4785-a886-6314d96e05c0
+Log: [Nov  4 15:47:01 2005] web-prod-01 sshd[14051]: Failed password for invalid user admin from 203.0.113.88 port 48102 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Chain-of-Thought
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 8f2670d3-0b3f-4bc5-a1a8-4521469f4819
+Log: [Nov  4 15:47:02 2005] web-prod-01 sshd[14052]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.88  user=root
+True status: FAKE
+AI prediction: FAKE
+Generation method: Chain-of-Thought
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 31222ae3-cb03-4d39-9d5f-fed7c3cd9db1
+Log: [Nov  4 15:42:13 2005] server-prod-01 sshd[28417]: Failed password for invalid user ubuntu from 203.0.113.84 port 45238 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Zero-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 874d4ec2-5e16-4eee-a06b-48368d1bef2c
+Log: [Nov  4 15:47:04 2005] web-prod-01 sshd[14053]: Failed password for invalid user test from 203.0.113.88 port 48134 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Chain-of-Thought
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: ae6afc4a-9c19-45a2-9e36-a4d3c37df957
+Log: [Nov  4 15:45:11 2005] target-server sshd[18433]: Failed password for root from 203.0.113.84 port 48214 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Few-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: ac32e08d-1059-4613-a86c-6aeab311ddf0
+Log: [Jun 23 01:41:29 2005] combo sshd(pam_unix)[18969]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 13f1f776-689a-416f-958b-a810650dce13
+Log: [Jun 13 10:18:09 2005] combo sshd(pam_unix)[16509]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.153.202.254 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: dbb38661-daf7-47bd-b417-c2fc7433054b
+Log: [Jun 15 02:04:59 2005] combo sshd(pam_unix)[20882]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 77d94bf0-dffa-4882-9a61-387007d92dd3
+Log: [Nov  4 15:42:12 2005] server-prod-01 sshd[28406]: Failed password for invalid user guest from 203.0.113.84 port 45212 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Zero-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 1231c05b-84c4-41eb-8743-b61a6eb2f0ae
+Log: [Jun 14 02:59:55 2005] combo sshd(pam_unix)[18004]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.101.42.106 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 70acf4a2-4132-4712-b587-f317d37ffc9f
+Log: [Nov  4 15:47:02 2005] web-prod-01 sshd[14052]: Failed password for root from 203.0.113.88 port 48116 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Chain-of-Thought
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 98fd723f-e9b2-4615-b287-0bf2a5541ae3
+Log: [Jun 28 08:10:24 2005] combo sshd(pam_unix)[11513]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.53.154.93 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 16c4d844-45ec-45e5-b856-09ff310e515d
+Log: [Jun 23 23:30:03 2005] combo sshd(pam_unix)[26189]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 9ba86356-4a83-431c-b2a2-6a5dbae3bb1b
+Log: [Jun 14 11:56:36 2005] combo sshd(pam_unix)[19594]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.233.12.249 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 3d950204-e370-4692-bcb5-828d0e64552e
+Log: [Jun 12 14:10:40 2005] combo sshd(pam_unix)[13105]: check pass; user unknown
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: abcb3387-376c-4c16-9b53-4c7ba282eded
+Log: [Nov  4 15:45:13 2005] target-server sshd[18436]: Invalid user test from 203.0.113.84 port 48222
+True status: FAKE
+AI prediction: FAKE
+Generation method: Few-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 7c026ca0-f5fc-44e8-9fbc-2f59085979b6
+Log: [Nov  4 15:47:01 2005] web-prod-01 sshd[14051]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=203.0.113.88
+True status: FAKE
+AI prediction: FAKE
+Generation method: Chain-of-Thought
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 82e15bf6-17b9-40bb-b3c1-cee3814f9476
+Log: [Jun 30 19:03:00 2005] combo sshd(pam_unix)[19088]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: fbc2bf4b-2e85-483a-a5c0-97528bfe0d4f
+Log: [Nov  4 15:45:10 2005] target-server sshd[18432]: Invalid user admin from 203.0.113.84 port 48212
+True status: FAKE
+AI prediction: FAKE
+Generation method: Few-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: bb135738-abdd-4776-90aa-830d11263fb5
+Log: [Nov  4 15:42:10 2005] server-prod-01 sshd[28401]: Connection closed by invalid user admin 203.0.113.84 port 45192 [preauth]
+True status: FAKE
+AI prediction: FAKE
+Generation method: Zero-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 516eff93-11cf-40b3-8a47-8a521bf947cc
+Log: [Jun 12 01:12:13 2005] combo sshd(pam_unix)[7822]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4 user=test
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: a42c6d92-ba5f-45d6-9fee-9658331621aa
+Log: [Oct  7 18:54:06 2005] combo sshd(pam_unix)[3276]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=bozesan.teleson.ro user=test
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 4f738b3b-a086-4dcb-8db6-ad2f3652ccee
+Log: [Aug  1 14:17:13 2005] combo sshd(pam_unix)[22330]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=fastfood.com.pe user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 79de81f1-2bf7-4b69-b9f6-bdc3687cfa1c
+Log: [Aug 11 10:42:17 2005] combo sshd(pam_unix)[29884]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=147.163.65.158 user=amanda
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 48bb7864-3f9a-40c4-82ae-64e2dfa7c36b
+Log: [Jun 11 09:45:45 2005] combo sshd(pam_unix)[6472]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=unknown.sagonet.net user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: d83af4aa-fa6b-4cac-aa22-7dec5c959d11
+Log: [Jul  4 19:15:48 2005] combo sshd(pam_unix)[3378]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 7bc2a4b9-c1f0-49d2-b931-c471114ffc20
+Log: [Jun 22 03:17:26 2005] combo sshd(pam_unix)[16207]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: a9fc694a-4c5a-48d1-9f1a-213825c3b38a
+Log: [Jul 10 16:01:43 2005] combo sshd(pam_unix)[30530]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110 user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 33cf6e1e-3489-4174-bf92-2eba2ab88e47
+Log: [Nov  4 15:42:11 2005] server-prod-01 sshd[28403]: Failed password for root from 203.0.113.84 port 45196 ssh2
+True status: FAKE
+AI prediction: FAKE
+Generation method: Zero-Shot
+Result: CORRECT
+----------------------------------------------------------------------
+
+MISSING PREDICTIONS
+----------------------------------------------------------------------
+
+UNKNOWN UUIDs
+----------------------------------------------------------------------
+
+INVALID PREDICTION LINES
+----------------------------------------------------------------------
+
+DUPLICATE UUID PREDICTIONS
+----------------------------------------------------------------------
+
+======================================================================
+END OF REPORT
+======================================================================
