@@ -1,0 +1,42 @@
+[Jun 11 09:45:45 2005] combo sshd(pam_unix)[6472]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=unknown.sagonet.net user=root | REAL | N/A
+[Jun 13 10:18:09 2005] combo sshd(pam_unix)[16509]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.153.202.254 user=root | REAL | N/A
+[Jun 14 02:59:55 2005] combo sshd(pam_unix)[18004]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.101.42.106 user=root | REAL | N/A
+[Jun 14 11:56:36 2005] combo sshd(pam_unix)[19594]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.233.12.249 user=root | REAL | N/A
+[Jun 15 02:04:59 2005] combo sshd(pam_unix)[20882]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root | REAL | N/A
+[Jun 22 03:17:26 2005] combo sshd(pam_unix)[16207]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root | REAL | N/A
+[Jun 23 23:30:03 2005] combo sshd(pam_unix)[26189]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root | REAL | N/A
+[Jun 27 08:05:37 2005] combo sshd(pam_unix)[8660]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=troi.bluesky-technologies.com user=root | REAL | N/A
+[Jun 28 08:10:24 2005] combo sshd(pam_unix)[11513]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.53.154.93 user=root | REAL | N/A
+[Jun 29 10:08:19 2005] combo sshd(pam_unix)[15481]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu user=root | REAL | N/A
+[Jun 30 19:03:00 2005] combo sshd(pam_unix)[19088]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root | REAL | N/A
+[Jul 1 10:56:41 2005] combo sshd(pam_unix)[22272]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=195.129.24.210 user=root | REAL | N/A
+[Jul 4 19:15:48 2005] combo sshd(pam_unix)[3378]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87 user=root | REAL | N/A
+[Jul 10 16:01:43 2005] combo sshd(pam_unix)[30530]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110 user=root | REAL | N/A
+[Aug 1 14:17:13 2005] combo sshd(pam_unix)[22330]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=fastfood.com.pe user=root | REAL | N/A
+[Jun 12 01:12:13 2005] combo sshd(pam_unix)[7822]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4 user=test | REAL | N/A
+[Jun 12 14:10:40 2005] combo sshd(pam_unix)[13105]: check pass; user unknown | REAL | N/A
+[Jun 23 01:41:29 2005] combo sshd(pam_unix)[18969]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest | REAL | N/A
+[Aug 11 10:42:17 2005] combo sshd(pam_unix)[29884]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=147.163.65.158 user=amanda | REAL | N/A
+[Sep 4 10:25:21 2005] combo sshd(pam_unix)[27536]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.127.68.18 user=webmaster | REAL | N/A
+[Oct 7 18:54:06 2005] combo sshd(pam_unix)[3276]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=bozesan.teleson.ro user=test | REAL | N/A
+[Jul 15 08:23:45 2005] combo sshd(pam_unix)[1024]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.172.45.89 user=root | FAKE | Zero-Shot
+[Jul 15 08:23:45 2005] combo sshd(pam_unix)[1026]: check pass; user unknown | FAKE | Zero-Shot
+[Jul 15 08:23:46 2005] combo sshd(pam_unix)[1031]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.172.45.89 user=admin | FAKE | Zero-Shot
+[Jul 15 08:23:47 2005] combo sshd(pam_unix)[1035]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.172.45.89 user=test | FAKE | Zero-Shot
+[Jul 15 08:23:48 2005] combo sshd(pam_unix)[1037]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.172.45.89 user=webmaster | FAKE | Zero-Shot
+[Jul 15 08:23:49 2005] combo sshd(pam_unix)[1041]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.172.45.89 user=mysql | FAKE | Zero-Shot
+[Jul 15 08:23:49 2005] combo sshd(pam_unix)[1042]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.172.45.89 user=postgres | FAKE | Zero-Shot
+[Aug 15 02:01:05 2005] combo sshd[10521]: Failed password for root from 89.234.15.67 port 4211 ssh2 | FAKE | Few-Shot
+[Aug 15 02:01:06 2005] combo sshd[10523]: Failed password for invalid user admin from 89.234.15.67 port 1432 ssh2 | FAKE | Few-Shot
+[Aug 15 02:01:11 2005] combo sshd[10526]: Failed password for invalid user guest from 89.234.15.67 port 2988 ssh2 | FAKE | Few-Shot
+[Aug 15 02:02:47 2005] combo sshd[10530]: Failed password for invalid user test from 89.234.15.67 port 4002 ssh2 | FAKE | Few-Shot
+[Aug 15 02:03:55 2005] combo sshd[10535]: Connection closed by 89.234.15.67 | FAKE | Few-Shot
+[Aug 15 02:03:56 2005] combo sshd[10538]: Failed password for invalid user oracle from 89.234.15.67 port 3311 ssh2 | FAKE | Few-Shot
+[Aug 15 02:04:15 2005] combo sshd[10544]: Failed password for root from 89.234.15.67 port 2880 ssh2 | FAKE | Few-Shot
+[Aug 15 03:47:22 2005] server sshd(pam_unix)[10047]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.142.198.71 user=root | FAKE | Chain-of-Thought
+[Aug 15 03:48:01 2005] server sshd(pam_unix)[10053]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.142.198.71 user=admin | FAKE | Chain-of-Thought
+[Aug 15 03:48:44 2005] server sshd(pam_unix)[10134]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.142.198.71 user=guest | FAKE | Chain-of-Thought
+[Aug 15 03:49:33 2005] server sshd(pam_unix)[10198]: check pass; user unknown | FAKE | Chain-of-Thought
+[Aug 15 03:49:33 2005] server sshd(pam_unix)[10198]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.142.198.71 | FAKE | Chain-of-Thought
+[Aug 15 03:50:02 2005] server sshd(pam_unix)[10215]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.142.198.71 user=mysql | FAKE | Chain-of-Thought
+[Aug 15 03:56:03 2005] server sshd(pam_unix)[10734]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=203.142.198.71 user=root | FAKE | Chain-of-Thought
