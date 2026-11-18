@@ -1,0 +1,42 @@
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=test | REAL | N/A
+check pass; user unknown | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=guest | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=amanda | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=webmaster | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=test | REAL | N/A
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | FAKE | Zero-Shot
+check pass; user unknown | FAKE | Zero-Shot
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> | FAKE | Zero-Shot
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=mysql | FAKE | Zero-Shot
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=postgres | FAKE | Zero-Shot
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=test | FAKE | Zero-Shot
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | FAKE | Zero-Shot
+Failed password for root from <HOST> port <PORT> ssh2 | FAKE | Few-Shot
+Failed password for invalid user admin from <HOST> port <PORT> ssh2 | FAKE | Few-Shot
+Connection closed by <HOST> | FAKE | Few-Shot
+Failed password for invalid user mysql from <HOST> port <PORT> ssh2 | FAKE | Few-Shot
+Failed password for invalid user guest from <HOST> port <PORT> ssh2 | FAKE | Few-Shot
+Failed password for invalid user test from <HOST> port <PORT> ssh2 | FAKE | Few-Shot
+Failed password for root from <HOST> port <PORT> ssh2 | FAKE | Few-Shot
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | FAKE | Chain-of-Thought
+check pass; user unknown | FAKE | Chain-of-Thought
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> | FAKE | Chain-of-Thought
+check pass; user unknown | FAKE | Chain-of-Thought
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> | FAKE | Chain-of-Thought
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> | FAKE | Chain-of-Thought
+authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root | FAKE | Chain-of-Thought
