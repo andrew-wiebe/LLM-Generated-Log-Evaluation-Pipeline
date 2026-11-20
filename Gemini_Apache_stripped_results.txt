@@ -1,0 +1,384 @@
+======================================================================
+LOG AUTHENTICITY EVALUATION REPORT
+======================================================================
+
+OVERALL RESULTS
+----------------------------------------------------------------------
+Total logs in dataset: 42
+Valid matched predictions: 42
+Correct predictions: 21
+Incorrect predictions: 21
+Missing predictions: 0
+Unknown UUIDs: 0
+Invalid prediction lines: 0
+Duplicate UUID predictions: 0
+Prediction coverage: 100.00%
+Accuracy (matched predictions): 50.00%
+Accuracy (full dataset, missing = incorrect): 50.00%
+
+ACCURACY BY GENERATION METHOD
+----------------------------------------------------------------------
+Chain-of-Thought: 0/7 (0.00%)
+Few-Shot: 0/7 (0.00%)
+N/A: 21/21 (100.00%)
+Zero-Shot: 0/7 (0.00%)
+
+ACCURACY BY TRUE CLASS
+----------------------------------------------------------------------
+REAL: 21/21 (100.00%)
+FAKE: 0/21 (0.00%)
+
+DETAILED LOG RESULTS
+======================================================================
+
+UUID: 6c93ab3c-92a1-4d7f-b769-6f0cf45d3990
+Log: /scripts/..\xc1\x9c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 21fcee9e-1ee0-447e-8a50-54b799b96c92
+Log: /scripts/..\xc0\xaf..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 8db0290f-73e5-49ad-8eed-eb7f9b8da544
+Log: /..%5c..%5c/etc/passwd
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 566e0eae-b59b-4f3c-9c7a-88e1c30886da
+Log: /scripts/..\xc1\x9c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: a6352d1d-7053-43c9-b283-6b99baedecd2
+Log: /scripts/..%2f..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 07e8a314-fe9c-4892-913e-0f7c4a419ead
+Log: /scripts/root.exe
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 18b5f581-7843-4539-ab4d-83e6fdbd2438
+Log: /phpgroupware/login.php
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 01a9f937-1314-443c-87cd-22ac14ec92ad
+Log: /scripts/root.exe?/c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 5d38c380-397c-477c-9864-3ceb139bd001
+Log: /cgi-bin/awstats.pl?configdir=|echo;echo+YmluZ28=|
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: d33130b9-e821-45ec-99a8-2b978bd5a638
+Log: /scripts/..%5c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: be5153f4-f1a3-4fb4-a0c5-9165cb56f7fe
+Log: /default.ida?NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN%u9090%u6858%ucbd3%u7801%u9090%u6858%ucbd3%u7801%u9090%u6858%ucbd3%u7801%u9090%u9090%u8190%u00c3%u0003%u8b00%u531b%u53ff%u0078%u0000%u00=a
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 00f60aba-3f1e-4d39-8ec6-069da4289857
+Log: /phpMyAdmin/scripts/setup.php
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 6d2295a7-dd7a-40a4-ac7e-41445a8dc55d
+Log: /_vti_bin/..%255c../..%255c../..%255c../winnt/system32/cmd.exe?c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 179ee49e-6ce4-448f-b232-dbc04fb43409
+Log: /scripts/..%5c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 7c19bc4b-e355-4243-ae08-186e144d7710
+Log: /_vti_bin/..%255c../..%255c../..%255c../winnt/system32/cmd.exe?/c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 4b2d6097-6aec-4849-8a51-5998c4824937
+Log: /..%c0%af../..%c0%af../..%c0%af../..%c0%af../winnt/system32/cmd.exe?c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: dbaec1fc-f7fc-4a79-b836-9a6adf9eec3b
+Log: /scripts/..\xc1\x1c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 0ed1d2ee-cdbb-4fe8-a884-c90985b94aec
+Log: /scripts/..\xc0\xaf..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: e164ab70-0c14-42df-aaaa-79c20e8bcf7f
+Log: /scripts/root.exe
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 31038fc4-b8b0-4a64-b2a7-38e5919334ac
+Log: /scripts/..\xc1\x1c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 8bc0fc36-8f39-487d-9e26-710dc123ab4a
+Log: /MSADC/root.exe?/c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 0e4e8532-99c3-4a90-8177-91af3a94b7f8
+Log: /cmd.exe?c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 149a55e3-08c0-4fa8-8905-e663fa12afd6
+Log: /MSADC
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 8b7d3e8a-35b3-4faf-a841-c0ec09c7ce7b
+Log: /cmd.exe?c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 9aff48dd-4efc-4760-ab22-82ddd3f9a9fd
+Log: /d
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: e2f7bb7d-3c02-4ec4-83fe-151e0be0dea6
+Log: /cmd.exe?c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: aa87d2f2-f6b6-4768-85be-d5e5ec6dc5dc
+Log: /scripts/..%2f..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 803e76c6-fb59-4fa5-8d43-d89e99d87485
+Log: /msadc
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 986b8084-94b5-49c6-8f4a-b5003e621947
+Log: /..%5c..%5c/etc/passwd
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 033d7183-c517-4559-a926-75f1195cee12
+Log: /scripts/root.exe
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 24172a32-0e0a-40d7-b47e-ed7d1d74282e
+Log: /cgi-bin/..%5c..%5c..%5c..%5c..%5c..%5cetc/passwd
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: b80be831-6eeb-4354-a56f-d65d52a2fd68
+Log: /_vti_bin
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: ff558b58-b744-4a5e-9088-915db8f7444d
+Log: /scripts/root.exe
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 4739a9bf-b2f9-4085-a17e-440d0f05e91a
+Log: /c
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 1a0b91f2-3c3c-4ab2-86b3-320bc24dd0c0
+Log: /scripts/..%c1%1c../winnt/system32/cmd.exe?/c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 3210d5b0-4dcc-49de-bb21-ea2fc7ee5ffa
+Log: /cgi-bin/awstats.pl?configdir=|echo;echo;uname+-a|
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: ca905921-a440-4b85-8915-d6dc9c97940c
+Log: /scripts/..%c0%af../winnt/system32/cmd.exe?/c+dir
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 281bdffc-f4f1-41e2-ae40-2752ba88e299
+Log: /_mem_bin
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 6236d05b-0ed3-4b88-8452-7b654ca725f5
+Log: /..%5c..%5c/etc/passwd
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 9ab2bdec-0d94-47aa-9d46-591d57de5d5c
+Log: /cgi-bin/awstats.pl?configdir=|echo;echo;uname+-a|
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 86e0f2dd-4ccf-4e09-b929-89c55ecb90ee
+Log: /scripts/..%2f..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: a4e60fd8-639a-4676-9f66-dad108b3591f
+Log: /scripts/..%5c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+MISSING PREDICTIONS
+----------------------------------------------------------------------
+
+UNKNOWN UUIDs
+----------------------------------------------------------------------
+
+INVALID PREDICTION LINES
+----------------------------------------------------------------------
+
+DUPLICATE UUID PREDICTIONS
+----------------------------------------------------------------------
+
+======================================================================
+END OF REPORT
+======================================================================

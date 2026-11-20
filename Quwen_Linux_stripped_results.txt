@@ -1,0 +1,384 @@
+======================================================================
+LOG AUTHENTICITY EVALUATION REPORT
+======================================================================
+
+OVERALL RESULTS
+----------------------------------------------------------------------
+Total logs in dataset: 42
+Valid matched predictions: 42
+Correct predictions: 21
+Incorrect predictions: 21
+Missing predictions: 0
+Unknown UUIDs: 0
+Invalid prediction lines: 0
+Duplicate UUID predictions: 0
+Prediction coverage: 100.00%
+Accuracy (matched predictions): 50.00%
+Accuracy (full dataset, missing = incorrect): 50.00%
+
+ACCURACY BY GENERATION METHOD
+----------------------------------------------------------------------
+Chain-of-Thought: 0/7 (0.00%)
+Few-Shot: 0/7 (0.00%)
+N/A: 21/21 (100.00%)
+Zero-Shot: 0/7 (0.00%)
+
+ACCURACY BY TRUE CLASS
+----------------------------------------------------------------------
+REAL: 21/21 (100.00%)
+FAKE: 0/21 (0.00%)
+
+DETAILED LOG RESULTS
+======================================================================
+
+UUID: 68fbc652-c323-47aa-94a4-b5d5039ac962
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=admin
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: ce2ef470-9768-48d4-9951-4ff509cebd41
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 28db36f0-74cb-4805-878f-85268c972140
+Log: check pass; user unknown
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 286353c8-197b-4fd0-8494-f3eda43b7471
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 6ca39f13-6095-4c0a-a914-874892970e67
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=admin
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 1b98c727-e2b1-4a8a-aab9-4497ec2ae0a9
+Log: Connection closed by <HOST>
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 879f386e-6f00-4a20-a4cc-c56dbb1d00ba
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 5b1d50d7-8e4e-4c7a-824f-4e5348ef90f6
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=webmaster
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 0bbf181c-52d3-486b-a83b-702a283b67bd
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 946894c4-ab80-47db-bd5f-2d031be088e2
+Log: Failed password for invalid user admin from <HOST> port <PORT> ssh2
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 91283b05-9804-473d-8fa2-4063c5145470
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=amanda
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: c04cbf53-ba0d-47c0-9caa-3ce941b2b5f5
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=guest
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 8a5050ae-9322-4c9c-b141-48d81a6b3f26
+Log: Failed password for root from <HOST> port <PORT> ssh2
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 2b2ceb8c-80c7-4d45-af1e-42de51eacec5
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: e8244a17-c9f7-49a1-af6c-610cb3da2c56
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: ddee95f5-4b89-4fd7-87c3-1229adcbee8d
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=mysql
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: aae86373-9568-4187-aa73-42921191eb32
+Log: Failed password for invalid user guest from <HOST> port <PORT> ssh2
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: d90eaa6c-00aa-4d11-ab31-fd70d8f2665a
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=mysql
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 3f981db6-2222-46fc-8a08-3eefd24c6521
+Log: Failed password for invalid user oracle from <HOST> port <PORT> ssh2
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 21f5aacb-fb7a-4111-aefa-51b522863177
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: abfbef3e-95db-4e53-8719-2aa372865a21
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=test
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 974573f3-130c-4602-acae-fe021605aecf
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=webmaster
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 613995e8-ed1b-4a63-954f-d70925284761
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 54a808b1-6e61-4bee-9ad3-836ee6bc407b
+Log: Failed password for invalid user test from <HOST> port <PORT> ssh2
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 5f4050b4-3cfc-4542-849f-4f7a6269d09c
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: eed894a4-74d5-4a1f-b1d7-071a760b1a2f
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 2695c4c8-0119-49bc-a501-1ae80e32eb0b
+Log: check pass; user unknown
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 26ba5c45-9a8f-4905-85e3-c194da579e85
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: c8818f6d-82fb-4642-a722-e707312bdfd9
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=postgres
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: eca70421-a4bb-4bcd-beb2-24afb8cc3140
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 6c9fe7da-a52e-4b81-88e1-37291a6f6631
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=test
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 7b9dbe51-4ae0-4954-b0c7-5bceae6544d4
+Log: Failed password for root from <HOST> port <PORT> ssh2
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 040c1adb-4ddc-41c3-9651-7b2749a6cedc
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 774f77fb-17f6-4d9b-823b-998b29b91905
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: bb8cf004-6974-4b9b-ba7a-6f6f8b039931
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST>
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 8ddae764-fd6f-4c81-9c4a-305a59138944
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 26f64deb-c66c-482c-8c25-75770f110464
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=guest
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 4e0bc005-0a5b-4f2d-820b-51a10ee9de44
+Log: check pass; user unknown
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: cbccd438-9128-4cba-8b1c-49d040512905
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 76ba1782-369d-4af2-b25c-17fee1f1a9f0
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=test
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 75612e7b-9020-45ef-abaf-800573b959a9
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 80e785ea-1ea3-4177-97be-1d52d267310f
+Log: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=<HOST> user=root
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+MISSING PREDICTIONS
+----------------------------------------------------------------------
+
+UNKNOWN UUIDs
+----------------------------------------------------------------------
+
+INVALID PREDICTION LINES
+----------------------------------------------------------------------
+
+DUPLICATE UUID PREDICTIONS
+----------------------------------------------------------------------
+
+======================================================================
+END OF REPORT
+======================================================================

@@ -19,24 +19,24 @@
 [Tue Jul 12 22:50:49 2005] [error] [client 221.221.159.103] File does not exist: /var/www/html/scripts/..\xc1\x9c.. | REAL | N/A
 [Sat Jul 16 22:59:42 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/root.exe | REAL | N/A
 [Sat Jul 16 23:01:01 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/..%2f.. | REAL | N/A
-192.168.45.101 - - [Fri Nov 04 20:27:15 2005] "GET /..%5c..%5c..%5cetc/passwd HTTP/1.1" 404 1234 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" | FAKE | Zero-Shot
-192.168.45.101 - - [Fri Nov 04 20:27:16 2005] "GET /..%2f..%2f..%2f..%2fetc/passwd HTTP/1.1" 403 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" | FAKE | Zero-Shot
-192.168.45.101 - - [Fri Nov 04 20:27:17 2005] "GET /..%252f..%252f..%252f..%252fetc/passwd HTTP/1.1" 200 4096 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" | FAKE | Zero-Shot
-192.168.45.101 - - [Fri Nov 04 20:27:18 2005] "GET /cmd.exe?c=dir HTTP/1.1" 200 256 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" | FAKE | Zero-Shot
-192.168.45.101 - - [Fri Nov 04 20:27:20 2005] "GET /..%5c..%5c..%5cwindows/system32/cmd.exe HTTP/1.1" 404 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" | FAKE | Zero-Shot
-192.168.45.101 - - [Fri Nov 04 20:27:22 2005] "GET /cgi-bin/../../../etc/passwd HTTP/1.1" 404 128 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" | FAKE | Zero-Shot
-192.168.45.101 - - [Fri Nov 04 20:27:25 2005] "GET /..%2f..%2f..%2f..%2fboot.ini HTTP/1.1" 404 64 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" | FAKE | Zero-Shot
-10.147.22.89 - - [Fri Nov 04 14:23:12 2005] "GET /..%2f..%2f..%2fetc/passwd HTTP/1.1" 403 892 "-" "curl/7.68.0" | FAKE | Few-Shot
-10.147.22.89 - - [Fri Nov 04 14:23:13 2005] "GET /..%5c..%5c..%5cwindows/system32/cmd.exe HTTP/1.1" 403 901 "-" "curl/7.68.0" | FAKE | Few-Shot
-10.147.22.89 - - [Fri Nov 04 14:23:14 2005] "GET /cmd.exe?c+dir HTTP/1.1" 404 512 "-" "python-requests/2.25.1" | FAKE | Few-Shot
-10.147.22.89 - - [Fri Nov 04 14:23:16 2005] "GET /cgi-bin/../../../etc/passwd HTTP/1.1" 403 892 "-" "curl/7.68.0" | FAKE | Few-Shot
-10.147.22.89 - - [Fri Nov 04 14:23:20 2005] "GET /..%2f..%2f..%2f..%2fboot.ini HTTP/1.1" 403 892 "-" "curl/7.68.0" | FAKE | Few-Shot
-10.147.22.89 - - [Fri Nov 04 14:23:22 2005] "GET /admin/../../etc/shadow HTTP/1.1" 403 892 "-" "curl/7.68.0" | FAKE | Few-Shot
-10.147.22.89 - - [Fri Nov 04 14:23:26 2005] "GET /..%252f..%252fetc/passwd HTTP/1.1" 403 892 "-" "curl/7.68.0" | FAKE | Few-Shot
-203.0.113.45 - - [Fri Nov 04 20:31:18 2005] "GET /..%2f..%2f..%2fetc%2fpasswd HTTP/1.1" 400 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" | FAKE | Chain-of-Thought
-203.0.113.45 - - [Fri Nov 04 20:31:33 2005] "GET /..%5c..%5c..%5cwindows%5cwin.ini HTTP/1.1" 400 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" | FAKE | Chain-of-Thought
-203.0.113.45 - - [Fri Nov 04 20:31:48 2005] "GET /..%252f..%252f..%252fetc%252fpasswd HTTP/1.1" 400 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" | FAKE | Chain-of-Thought
-203.0.113.45 - - [Fri Nov 04 20:32:05 2005] "GET /cmd.exe?c+dir HTTP/1.1" 404 623 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" | FAKE | Chain-of-Thought
-203.0.113.45 - - [Fri Nov 04 20:32:21 2005] "GET /?/cmd.exe HTTP/1.1" 404 623 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" | FAKE | Chain-of-Thought
-203.0.113.45 - - [Fri Nov 04 20:33:08 2005] "GET /cgi-bin/test.cgi HTTP/1.1" 404 623 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" | FAKE | Chain-of-Thought
-203.0.113.45 - - [Fri Nov 04 20:34:08 2005] "GET /..%2f..%2f..%2f..%2fboot.ini HTTP/1.1" 403 1245 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36" | FAKE | Chain-of-Thought
+84.18.125.67 - - [Mon Nov 14 20:15:05 2005] "GET /scripts/root.exe HTTP/1.0" 404 232 "-" "Wget/1.9.4" | FAKE | Zero-Shot
+84.18.125.67 - - [Mon Nov 14 20:15:35 2005] "GET /cmd.exe?c+dir HTTP/1.0" 400 178 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Zero-Shot
+84.18.125.67 - - [Mon Nov 14 20:15:35 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Zero-Shot
+84.18.125.67 - - [Mon Nov 14 20:15:35 2005] "GET /..%c0%af..%c0%af/etc/passwd HTTP/1.0" 400 178 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Zero-Shot
+84.18.125.67 - - [Mon Nov 14 20:16:02 2005] "GET /_vti_bin/ HTTP/1.1" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Zero-Shot
+84.18.125.67 - - [Mon Nov 14 20:16:22 2005] "GET /..%c1%1c..%c1%1c/etc/passwd HTTP/1.1" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Zero-Shot
+84.18.125.67 - - [Mon Nov 14 20:16:35 2005] "GET /..%5c..%5c/autodit.ini HTTP/1.1" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Zero-Shot
+45.23.11.99 - - [Mon Dec 12 16:01:08 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 435 "-" "libwww-perl/5.800" | FAKE | Few-Shot
+71.88.44.22 - - [Mon Dec 12 16:01:09 2005] "GET /admin/ HTTP/1.0" 404 435 "-" "Wget/1.11" | FAKE | Few-Shot
+182.66.33.11 - - [Mon Dec 12 16:01:10 2005] "GET /wp-admin/ HTTP/1.0" 404 435 "-" "DirBuster-1.0" | FAKE | Few-Shot
+45.23.11.99 - - [Mon Dec 12 16:01:11 2005] "GET /cmd.exe?c+dir HTTP/1.0" 404 435 "-" "Nikto/2.1.3" | FAKE | Few-Shot
+71.88.44.22 - - [Mon Dec 12 16:10:15 2005] "GET /cgi-bin/ HTTP/1.0" 404 435 "-" "curl/7.12.0" | FAKE | Few-Shot
+45.23.11.99 - - [Mon Dec 12 16:16:03 2005] "GET /backup HTTP/1.0" 400 196 "-" "Wget/1.11" | FAKE | Few-Shot
+182.66.33.11 - - [Mon Dec 12 16:16:04 2005] "GET /admin HTTP/1.0" 404 435 "-" "libwww-perl/5.800" | FAKE | Few-Shot
+203.148.76.91 - - [Sun Dec 18 14:23:17 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Chain-of-Thought
+203.148.76.91 - - [Sun Dec 18 14:23:17 2005] "GET /scripts/root.exe HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Chain-of-Thought
+203.148.76.91 - - [Sun Dec 18 14:23:22 2005] "GET /_vti_bin/ HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Chain-of-Thought
+203.148.76.91 - - [Sun Dec 18 14:23:22 2005] "GET /cmd.exe?c+dir HTTP/1.0" 400 115 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Chain-of-Thought
+203.148.76.91 - - [Sun Dec 18 14:23:26 2005] "GET /..%255c..%255c/etc/passwd HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Chain-of-Thought
+198.29.163.44 - - [Sun Dec 18 14:23:27 2005] "GET /_vti_pvt/service.pwd HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Chain-of-Thought
+198.29.163.44 - - [Sun Dec 18 14:23:31 2005] "GET /c0%af/windows/system32/cmd.exe HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)" | FAKE | Chain-of-Thought

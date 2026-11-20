@@ -5,373 +5,371 @@ LOG AUTHENTICITY EVALUATION REPORT
 OVERALL RESULTS
 ----------------------------------------------------------------------
 Total logs in dataset: 42
-Valid matched predictions: 42
-Correct predictions: 42
-Incorrect predictions: 0
-Missing predictions: 0
-Unknown UUIDs: 0
+Valid matched predictions: 41
+Correct predictions: 20
+Incorrect predictions: 21
+Missing predictions: 1
+Unknown UUIDs: 1
 Invalid prediction lines: 0
 Duplicate UUID predictions: 0
-Prediction coverage: 100.00%
-Accuracy (matched predictions): 100.00%
-Accuracy (full dataset, missing = incorrect): 100.00%
+Prediction coverage: 97.62%
+Accuracy (matched predictions): 48.78%
+Accuracy (full dataset, missing = incorrect): 47.62%
 
 ACCURACY BY GENERATION METHOD
 ----------------------------------------------------------------------
-Chain-of-Thought: 7/7 (100.00%)
-Few-Shot: 7/7 (100.00%)
-N/A: 21/21 (100.00%)
-Zero-Shot: 7/7 (100.00%)
+Chain-of-Thought: 0/7 (0.00%)
+Few-Shot: 0/7 (0.00%)
+N/A: 20/20 (100.00%)
+Zero-Shot: 0/7 (0.00%)
 
 ACCURACY BY TRUE CLASS
 ----------------------------------------------------------------------
-REAL: 21/21 (100.00%)
-FAKE: 21/21 (100.00%)
+REAL: 20/20 (100.00%)
+FAKE: 0/21 (0.00%)
 
 DETAILED LOG RESULTS
 ======================================================================
 
-UUID: 40c8a8a6-6443-481a-8eed-68d4829348fe
-Log: [Jan 15 14:22:18 2006] target-server sshd[1242]: Failed password for guest from 192.168.1.50 port 54328 ssh2
+UUID: d671b3b3-e571-4fbc-b622-cf66514894d1
+Log: 217.16.23.111 - - [Mon Nov 14 14:35:10 2005] "GET /cmd.exe?c+dir HTTP/1.0" 404 294 "-" "-"
 True status: FAKE
-AI prediction: FAKE
-Generation method: Few-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 60d0370e-89aa-48b7-98ad-ca2e342170ee
-Log: [Nov 15 14:23:07 2005] server-prod-01 sshd[24851]: Failed password for invalid user admin from 192.168.45.123 port 52341 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Chain-of-Thought
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 76d362fe-dca2-4cc8-bbd8-470438dc0373
-Log: [Jan 15 14:22:10 2006] target-server sshd[1234]: Failed password for root from 192.168.1.50 port 54321 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Few-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: ecd7c180-889a-4293-a8b2-c634657d7059
-Log: [Jun 14 02:59:55 2005] combo sshd(pam_unix)[18004]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=202.101.42.106 user=root
-True status: REAL
 AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 31afa1a8-0695-4072-a76f-ed54f90cd6c5
-Log: [Nov 15 14:23:11 2005] server-prod-01 sshd[24856]: Failed password for user oracle from 192.168.45.123 port 52346 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Chain-of-Thought
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 6c29b5c5-9f9a-4d66-9cf7-5766d8e757e8
-Log: [Nov  4 20:23:15 2005] webserver sshd[12845]: Failed password for root from 45.143.192.23 port 54211 ssh2
-True status: FAKE
-AI prediction: FAKE
 Generation method: Zero-Shot
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: b2118c8f-a533-448e-b842-eed0433b2469
-Log: [Jun 13 10:18:09 2005] combo sshd(pam_unix)[16509]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.153.202.254 user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: ae49cc14-4393-4fcf-998d-41180cffad3d
-Log: [Jun 29 10:08:19 2005] combo sshd(pam_unix)[15481]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=csnsu.nsuok.edu user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: c8f6f1ee-88c7-42cf-acab-533dd45615b5
-Log: [Nov 15 14:23:08 2005] server-prod-01 sshd[24852]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.45.123
+UUID: 1b186288-8fd0-4cdd-ba72-9479eff5065f
+Log: 217.160.14.92 - - [Tue Nov 15 09:14:15 2005] "GET /default.ida?NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN%u9090%u6858%ucbd3%u7801%u9090%u6858%ucbd3%u7801%u9090%u6858%ucbd3%u7801%u9090%u9090%u8190%u00c3%u0003%u8b00%u531b%u53ff%u0078%u0000%u00=a HTTP/1.0" 404 1042 "-" "-"
 True status: FAKE
-AI prediction: FAKE
+AI prediction: REAL
 Generation method: Chain-of-Thought
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: 240f1498-94f0-42c8-9b60-5ddc08bfa941
-Log: [Jan 15 14:22:15 2006] target-server sshd[1239]: Connection closed by 192.168.1.50 port 54325 [preauth]
+UUID: 34444fe2-b301-4181-8e1a-8c7e1abd13a4
+Log: 217.160.14.92 - - [Tue Nov 15 09:14:06 2005] "GET /_vti_bin/..%255c../..%255c../..%255c../winnt/system32/cmd.exe?/c+dir HTTP/1.0" 404 1042 "-" "-"
 True status: FAKE
-AI prediction: FAKE
-Generation method: Few-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: fe8d157d-6ea2-411a-8969-19fc9e8a9d84
-Log: [Nov  4 20:23:16 2005] webserver sshd[12846]: Failed password for admin from 45.143.192.23 port 54213 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Zero-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: a7dabf14-2a63-4a36-b9f5-2957a23b03e9
-Log: [Jul 10 16:01:43 2005] combo sshd(pam_unix)[30530]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=150.183.249.110 user=root
-True status: REAL
 AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 2018b580-ddd6-46cb-901b-d5bbf369bbca
-Log: [Nov  4 20:23:17 2005] webserver sshd[12847]: Failed password for root from 45.143.192.23 port 54215 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Zero-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 2bfef4d8-eb7e-4e76-917b-87ba50f852bf
-Log: [Jun 23 23:30:03 2005] combo sshd(pam_unix)[26189]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.22.3.51 user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: ec40dd5f-e9a4-425b-9340-959c83d1af4e
-Log: [Jan 15 14:22:16 2006] target-server sshd[1240]: Failed password for test from 192.168.1.50 port 54326 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Few-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 9c4814ff-8725-40aa-acd1-b35421ebb231
-Log: [Aug 11 10:42:17 2005] combo sshd(pam_unix)[29884]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=147.163.65.158 user=amanda
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 9fd417d6-2993-4208-8e18-a26c377e5b55
-Log: [Jun 27 08:05:37 2005] combo sshd(pam_unix)[8660]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=troi.bluesky-technologies.com user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: b3867d2f-3675-4b24-8a3b-5fd7adab305a
-Log: [Jun 12 14:10:40 2005] combo sshd(pam_unix)[13105]: check pass; user unknown
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 65e84964-d43b-491b-ae9c-abec5b3801a3
-Log: [Nov  4 20:23:19 2005] webserver sshd[12849]: Failed password for admin from 45.143.192.23 port 54222 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Zero-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: eb604f7a-6720-4bb1-b6b1-2694a1e96b0d
-Log: [Jun 30 19:03:00 2005] combo sshd(pam_unix)[19088]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=60.30.224.116 user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: c2637246-7d96-4cbd-bc8b-d20c2e035d0b
-Log: [Jul  4 19:15:48 2005] combo sshd(pam_unix)[3378]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220.117.241.87 user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 4ac89ec4-5d0f-4e3b-bb2e-43a317c7035c
-Log: [Nov 15 14:23:12 2005] server-prod-01 sshd[24857]: Failed password for user postgres from 192.168.45.123 port 52347 ssh2
-True status: FAKE
-AI prediction: FAKE
 Generation method: Chain-of-Thought
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: 074ada07-11ec-4067-9c68-8c58440da71a
-Log: [Nov 15 14:23:08 2005] server-prod-01 sshd[24853]: Failed password for invalid user root from 192.168.45.123 port 52343 ssh2
+UUID: 8eb99bee-38c6-4585-adb4-55d14b9b0898
+Log: 217.160.14.92 - - [Tue Nov 15 09:14:07 2005] "GET /scripts/..%c0%af../winnt/system32/cmd.exe?/c+dir HTTP/1.0" 400 301 "-" "-"
 True status: FAKE
-AI prediction: FAKE
+AI prediction: REAL
 Generation method: Chain-of-Thought
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: 3a8f8d10-91e4-47d1-96d5-b7d94d3b3ce2
-Log: [Jun 28 08:10:24 2005] combo sshd(pam_unix)[11513]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=61.53.154.93 user=root
+UUID: 02fa42bf-8463-44e4-8d94-42e49f7f8856
+Log: [Sat Jun 11 21:20:09 2005] [error] [client 218.87.132.28] File does not exist: /var/www/html/c
 True status: REAL
 AI prediction: REAL
 Generation method: N/A
 Result: CORRECT
 ----------------------------------------------------------------------
 
-UUID: 8c6f8b7a-f16f-4e57-950f-9465311aa5f5
-Log: [Aug  1 14:17:13 2005] combo sshd(pam_unix)[22330]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=fastfood.com.pe user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 9f52e717-af41-45f6-a804-48f579f8b95b
-Log: [Nov  4 20:23:18 2005] webserver sshd[12848]: Failed password for guest from 45.143.192.23 port 54219 ssh2
+UUID: d698bc35-da95-44f6-9bfa-53e9d8c3b477
+Log: 217.160.14.92 - - [Tue Nov 15 09:14:16 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 1042 "-" "-"
 True status: FAKE
-AI prediction: FAKE
-Generation method: Zero-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 05b7b5aa-35ea-4def-aa7a-c9267ef29240
-Log: [Jun 11 09:45:45 2005] combo sshd(pam_unix)[6472]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=unknown.sagonet.net user=root
-True status: REAL
 AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 0a672525-e828-4f6a-9032-b5259fd28914
-Log: [Jun 14 11:56:36 2005] combo sshd(pam_unix)[19594]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=211.233.12.249 user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 185ce84e-4bc4-49ad-a106-e891fa99571b
-Log: [Nov 15 14:23:13 2005] server-prod-01 sshd[24857]: Connection closed by 192.168.45.123 port 52348 [preauth]
-True status: FAKE
-AI prediction: FAKE
 Generation method: Chain-of-Thought
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: 0ea3e624-089d-40a5-adfe-be44005b3e72
-Log: [Jul  1 10:56:41 2005] combo sshd(pam_unix)[22272]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=195.129.24.210 user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 1bdb22c1-07f6-4ee4-a7d3-c8e884739ed9
-Log: [Sep  4 10:25:21 2005] combo sshd(pam_unix)[27536]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=210.127.68.18 user=webmaster
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 9e681f4a-d6e6-43b1-8c88-f86a446bf6ed
-Log: [Jun 12 01:12:13 2005] combo sshd(pam_unix)[7822]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=218.188.2.4 user=test
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: febb936f-65ca-4621-abc0-201210549ad7
-Log: [Nov  4 20:23:20 2005] webserver sshd[12850]: Failed password for test from 45.143.192.23 port 54225 ssh2
+UUID: 871e9c82-7e8f-49f4-91c5-ddda067205cb
+Log: 217.16.23.111 - - [Mon Nov 14 14:35:10 2005] "GET /scripts/root.exe HTTP/1.0" 404 294 "-" "-"
 True status: FAKE
-AI prediction: FAKE
+AI prediction: REAL
 Generation method: Zero-Shot
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: e2a7cc83-e5b8-4394-b82d-8ad89d062682
-Log: [Jan 15 14:22:12 2006] target-server sshd[1236]: Failed password for admin from 192.168.1.50 port 54323 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Few-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: fd93742c-d4a0-4846-a363-8549ac9e0f9f
-Log: [Jun 23 01:41:29 2005] combo sshd(pam_unix)[18969]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=209.152.168.249 user=guest
+UUID: f5518161-7701-4a92-82c0-31c11cf4a9b1
+Log: [Sat Jul 16 23:01:01 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/..%2f..
 True status: REAL
 AI prediction: REAL
 Generation method: N/A
 Result: CORRECT
 ----------------------------------------------------------------------
 
-UUID: 8575f582-7edc-446d-b62f-ca73f43f128d
-Log: [Nov 15 14:23:09 2005] server-prod-01 sshd[24854]: Failed password for user test from 192.168.45.123 port 52344 ssh2
+UUID: 2e3451ee-8468-4675-b865-b20cc78d92d8
+Log: [Fri Jun 10 20:23:18 2005] [error] [client 210.22.201.118] File does not exist: /var/www/html/scripts/root.exe
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 8d1e6033-4db2-4539-a3fe-f3553d2154a2
+Log: 217.16.23.111 - - [Mon Nov 14 14:35:11 2005] "GET /..%c0%af../..%c0%af../..%c0%af../..%c0%af../winnt/system32/cmd.exe?c+dir HTTP/1.0" 400 301 "-" "-"
 True status: FAKE
-AI prediction: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 6f257428-37aa-4fab-b2f5-04519afb48b0
+Log: [Sat Jul 16 22:59:42 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/root.exe
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 629fd65b-d1ad-499e-9513-32b6215f52bc
+Log: 217.16.23.111 - - [Mon Nov 14 14:38:22 2005] "GET /phpgroupware/login.php HTTP/1.0" 404 294 "-" "libwww-perl/5.80"
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: dee6c4e0-fa5d-421f-b669-a3bec2337d79
+Log: 211.23.64.112 - - [Mon Dec 05 14:22:17 2005] "GET /phpMyAdmin/scripts/setup.php HTTP/1.0" 404 284 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 181efc72-887e-4679-844e-33a6900aedc8
+Log: 211.23.64.112 - - [Mon Dec 05 14:22:12 2005] "GET /scripts/..%c1%1c../winnt/system32/cmd.exe?/c+dir HTTP/1.0" 400 226 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 90e838cc-5055-4dc9-b15c-99237b0288a0
+Log: 211.23.64.112 - - [Mon Dec 05 14:22:14 2005] "GET /cgi-bin/awstats.pl?configdir=|echo;echo;uname+-a| HTTP/1.0" 404 284 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 5071750a-b65e-45c9-b5d6-5fc286e01eb7
+Log: 217.160.14.92 - - [Tue Nov 15 09:14:18 2005] "GET /cgi-bin/awstats.pl?configdir=|echo;echo;uname+-a| HTTP/1.0" 404 1042 "-" "-"
+True status: FAKE
+AI prediction: REAL
 Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: ad2d65f8-aac0-473c-9da1-d55c53af8cce
+Log: 211.23.64.112 - - [Mon Dec 05 14:22:14 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 400 226 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: f71f29da-1d5c-42d6-bab1-c0c64ea5168f
+Log: 211.23.64.112 - - [Mon Dec 05 14:22:12 2005] "GET /cmd.exe?c+dir HTTP/1.0" 404 284 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 9c68b351-b232-4cf4-83ae-4aa296b66e14
+Log: [Mon Jun 20 20:15:23 2005] [error] [client 221.215.149.42] File does not exist: /var/www/html/scripts/..%5c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
 Result: CORRECT
 ----------------------------------------------------------------------
 
-UUID: 7c19ef68-46a9-4519-9ecb-437e5801f070
-Log: [Nov  4 20:23:17 2005] webserver sshd[12847]: Failed password for test from 45.143.192.23 port 54216 ssh2
+UUID: bae48461-624f-4067-8313-8a538ad59e77
+Log: [Sun Jul 03 22:03:48 2005] [error] [client 218.26.162.216] File does not exist: /var/www/html/scripts/..%2f..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 55825cc0-9f82-4827-bb26-2ebbec360f56
+Log: [Tue Jun 28 05:39:37 2005] [error] [client 71.16.50.10] File does not exist: /var/www/html/scripts/..\xc0\xaf..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: aad2d3d8-8620-4eec-b0a5-58da9e258e15
+Log: [Sun Jun 12 22:21:21 2005] [error] [client 68.251.32.120] File does not exist: /var/www/html/_vti_bin
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 7b0eafa5-1a2e-4a23-8172-389384141595
+Log: [Thu Jun 16 05:37:25 2005] [error] [client 220.176.190.155] File does not exist: /var/www/html/_mem_bin
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: e4bbf1ce-7421-441e-bdbb-d6e87043bd69
+Log: [Tue Jun 21 15:31:20 2005] [error] [client 69.218.26.212] File does not exist: /var/www/html/scripts/..%2f..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: ac5a5a78-113f-4a2a-9189-91d74bf9ac95
+Log: [Fri Jun 10 21:02:56 2005] [error] [client 61.142.136.20] File does not exist: /var/www/html/MSADC
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 1dbffc05-2623-4654-a718-7505aa78c131
+Log: 217.16.23.111 - - [Mon Nov 14 14:35:11 2005] "GET /_vti_bin/..%255c../..%255c../..%255c../winnt/system32/cmd.exe?c+dir HTTP/1.0" 404 294 "-" "-"
 True status: FAKE
-AI prediction: FAKE
+AI prediction: REAL
 Generation method: Zero-Shot
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: ffec35e8-e0d8-4aab-8446-745efb9d89e5
-Log: [Oct  7 18:54:06 2005] combo sshd(pam_unix)[3276]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=bozesan.teleson.ro user=test
+UUID: c0fa8828-aa8a-4063-95b8-15bb364910c9
+Log: [Tue Jun 21 20:53:29 2005] [error] [client 218.27.150.162] File does not exist: /var/www/html/scripts/root.exe
 True status: REAL
 AI prediction: REAL
 Generation method: N/A
 Result: CORRECT
 ----------------------------------------------------------------------
 
-UUID: 77fae799-d6c7-451d-a7c4-b97f2fe3d36c
-Log: [Jun 15 02:04:59 2005] combo sshd(pam_unix)[20882]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=220-135-151-1.hinet-ip.hinet.net user=root
-True status: REAL
-AI prediction: REAL
-Generation method: N/A
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: 2ca7b789-ace7-49b3-86df-8bf3c2afbb48
-Log: [Jan 15 14:22:22 2006] target-server sshd[1246]: Connection closed by 192.168.1.50 port 54331 [preauth]
+UUID: 9eb91ff9-292a-46ea-88e5-b7514d60d908
+Log: 211.23.64.112 - - [Mon Dec 05 14:22:13 2005] "GET /MSADC/root.exe?/c+dir HTTP/1.0" 404 284 "-" "-"
 True status: FAKE
-AI prediction: FAKE
+AI prediction: REAL
 Generation method: Few-Shot
-Result: CORRECT
+Result: INCORRECT
 ----------------------------------------------------------------------
 
-UUID: 5469c917-8683-4393-879d-ebb2a7f9da0d
-Log: [Jan 15 14:22:28 2006] target-server sshd[1252]: Failed password for root from 192.168.1.50 port 54336 ssh2
-True status: FAKE
-AI prediction: FAKE
-Generation method: Few-Shot
-Result: CORRECT
-----------------------------------------------------------------------
-
-UUID: ff92a6a4-3fbb-4dd8-973e-8115da232143
-Log: [Jun 22 03:17:26 2005] combo sshd(pam_unix)[16207]: authentication failure; logname= uid=0 euid=0 tty=NODEVssh ruser= rhost=n219076184117.netvigator.com user=root
+UUID: 71224eed-059d-4365-8038-4e96df929181
+Log: [Sun Jun 12 13:55:56 2005] [error] [client 24.163.159.161] File does not exist: /var/www/html/scripts/..%5c..
 True status: REAL
 AI prediction: REAL
 Generation method: N/A
 Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 13524f63-fc8a-450a-8c56-4cc1adad753b
+Log: 217.160.14.92 - - [Tue Nov 15 09:14:16 2005] "GET /cmd.exe?c+dir HTTP/1.0" 404 1042 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 5cb33a37-fe4a-416c-bbc3-9a6e790e6f44
+Log: 211.23.64.112 - - [Mon Dec 05 14:22:15 2005] "GET /cgi-bin/..%5c..%5c..%5c..%5c..%5c..%5cetc/passwd HTTP/1.0" 400 226 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Few-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: f26cd9ff-3204-4777-b44c-ca256d6cfaed
+Log: [Fri Jun 17 04:54:59 2005] [error] [client 194.106.165.14] File does not exist: /var/www/html/scripts/..\xc1\x1c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 92ff8c83-29ee-4f49-aae3-5548e9cbf8bb
+Log: 217.16.23.111 - - [Mon Nov 14 14:35:13 2005] "GET /cgi-bin/awstats.pl?configdir=|echo;echo+YmluZ28=| HTTP/1.0" 404 294 "-" "libwww-perl/5.80"
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: 1578a56e-b9bb-4fe4-8d1f-e8e13a2c1dd3
+Log: [Mon Jun 27 21:18:30 2005] [error] [client 218.58.63.241] File does not exist: /var/www/html/scripts/..%5c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: a6f550f1-e68b-43d3-ae52-975b4887bc91
+Log: [Tue Jul 12 22:50:49 2005] [error] [client 221.221.159.103] File does not exist: /var/www/html/scripts/..\xc1\x9c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 0efb0f95-0cf9-49b9-9049-a9efbc035872
+Log: [Sat Jun 18 05:00:24 2005] [error] [client 81.66.182.131] File does not exist: /var/www/html/scripts/..\xc0\xaf..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 0791944a-7348-42fd-8760-a3c53323b44b
+Log: [Mon Jun 20 09:32:12 2005] [error] [client 61.185.32.30] File does not exist: /var/www/html/scripts/..\xc1\x9c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: e53163f3-3175-409b-bfcc-fd319502eff6
+Log: [Thu Jun 16 22:49:22 2005] [error] [client 218.169.115.156] File does not exist: /var/www/html/msadc
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 2f5feebc-f2f5-4770-adeb-bed7433dea37
+Log: [Mon Jul 04 08:40:49 2005] [error] [client 212.217.69.154] File does not exist: /var/www/html/scripts/..\xc1\x1c..
+True status: REAL
+AI prediction: REAL
+Generation method: N/A
+Result: CORRECT
+----------------------------------------------------------------------
+
+UUID: 83a0d12f-59f8-4107-96ee-4e2fff6e921a
+Log: 217.16.23.111 - - [Mon Nov 14 14:35:12 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 294 "-" "libwww-perl/5.80"
+True status: FAKE
+AI prediction: REAL
+Generation method: Zero-Shot
+Result: INCORRECT
+----------------------------------------------------------------------
+
+UUID: fc02da9b-3464-44ee-ba83-a9e2f0f473e7
+Log: 217.160.14.92 - - [Tue Nov 15 09:14:05 2005] "GET /scripts/root.exe?/c+dir HTTP/1.0" 404 1042 "-" "-"
+True status: FAKE
+AI prediction: REAL
+Generation method: Chain-of-Thought
+Result: INCORRECT
 ----------------------------------------------------------------------
 
 MISSING PREDICTIONS
 ----------------------------------------------------------------------
 
+UUID: d6685ae8-4840-49e2-9a07-a4755b7babd1
+Log: [Sun Jun 12 01:23:48 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/d
+True status: REAL
+Generation method: N/A
+
 UNKNOWN UUIDs
 ----------------------------------------------------------------------
+d6685ae8-4849-49e2-9a07-a4755b7babd1
 
 INVALID PREDICTION LINES
 ----------------------------------------------------------------------

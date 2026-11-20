@@ -1,42 +1,42 @@
-a2391a92-9832-4cdb-9f65-fcf14b2c164f | 10.147.22.89 - - [Fri Nov 04 14:23:13 2005] "GET /..%5c..%5c..%5cwindows/system32/cmd.exe HTTP/1.1" 403 901 "-" "curl/7.68.0"
-d8a667ea-547d-420e-9917-77df886268a6 | 192.168.45.101 - - [Fri Nov 04 20:27:20 2005] "GET /..%5c..%5c..%5cwindows/system32/cmd.exe HTTP/1.1" 404 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-939020d2-fe39-433b-abd5-3ecd1511b7bd | [Fri Jun 10 21:02:56 2005] [error] [client 61.142.136.20] File does not exist: /var/www/html/MSADC
-16b5d95c-9135-458a-9345-cedf684ac429 | 10.147.22.89 - - [Fri Nov 04 14:23:16 2005] "GET /cgi-bin/../../../etc/passwd HTTP/1.1" 403 892 "-" "curl/7.68.0"
-3a776b70-c49e-4dcb-aa76-b812042a8257 | [Thu Jun 16 05:37:25 2005] [error] [client 220.176.190.155] File does not exist: /var/www/html/_mem_bin
-bc846b85-efdb-4402-a3e4-4045be38f6d2 | 203.0.113.45 - - [Fri Nov 04 20:33:08 2005] "GET /cgi-bin/test.cgi HTTP/1.1" 404 623 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-d3524d3d-75d1-4e19-b042-fbed8f98b851 | 10.147.22.89 - - [Fri Nov 04 14:23:22 2005] "GET /admin/../../etc/shadow HTTP/1.1" 403 892 "-" "curl/7.68.0"
-7c13805f-1a30-4720-997f-b8b9a6f4fce8 | 203.0.113.45 - - [Fri Nov 04 20:31:18 2005] "GET /..%2f..%2f..%2fetc%2fpasswd HTTP/1.1" 400 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-84cd3549-8292-4098-b366-9ffa29115fc1 | [Mon Jun 20 20:15:23 2005] [error] [client 221.215.149.42] File does not exist: /var/www/html/scripts/..%5c..
-85cef4bf-3b01-4185-9614-c7536f03ee4d | [Sat Jun 18 05:00:24 2005] [error] [client 81.66.182.131] File does not exist: /var/www/html/scripts/..\xc0\xaf..
-2cec539d-b467-4c47-94a5-325d89d2c29c | [Tue Jun 28 05:39:37 2005] [error] [client 71.16.50.10] File does not exist: /var/www/html/scripts/..\xc0\xaf..
-c8718948-c4a8-4895-9eb6-1289e0ef9c42 | [Sat Jul 16 22:59:42 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/root.exe
-eddc90fd-37b0-4219-873f-6cb4b8b80ebf | 192.168.45.101 - - [Fri Nov 04 20:27:16 2005] "GET /..%2f..%2f..%2f..%2fetc/passwd HTTP/1.1" 403 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-0dce1c49-17ec-4ea1-9212-052f36db3a77 | 192.168.45.101 - - [Fri Nov 04 20:27:18 2005] "GET /cmd.exe?c=dir HTTP/1.1" 200 256 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-c07e414b-caf7-44c3-859b-4c669806dbf5 | [Tue Jul 12 22:50:49 2005] [error] [client 221.221.159.103] File does not exist: /var/www/html/scripts/..\xc1\x9c..
-4c918185-9857-4191-9833-d224307a5028 | 10.147.22.89 - - [Fri Nov 04 14:23:12 2005] "GET /..%2f..%2f..%2fetc/passwd HTTP/1.1" 403 892 "-" "curl/7.68.0"
-2820ef5f-821f-43b3-ba06-834f5029b7ee | [Sat Jun 11 21:20:09 2005] [error] [client 218.87.132.28] File does not exist: /var/www/html/c
-c224f2cb-fa70-40c8-9e55-e06fcf6c2614 | [Sun Jun 12 13:55:56 2005] [error] [client 24.163.159.161] File does not exist: /var/www/html/scripts/..%5c..
-56ac3ddc-0d88-4c1e-a92d-89c508462714 | [Sun Jul 03 22:03:48 2005] [error] [client 218.26.162.216] File does not exist: /var/www/html/scripts/..%2f..
-a09d3911-171b-459d-9555-6d5f0f445579 | 203.0.113.45 - - [Fri Nov 04 20:32:05 2005] "GET /cmd.exe?c+dir HTTP/1.1" 404 623 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-0931f61a-38b6-4230-9a82-f0c89fc3fb7e | 192.168.45.101 - - [Fri Nov 04 20:27:17 2005] "GET /..%252f..%252f..%252f..%252fetc/passwd HTTP/1.1" 200 4096 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-9ee34543-2400-4a39-b219-bf696d7f6d29 | [Thu Jun 16 22:49:22 2005] [error] [client 218.169.115.156] File does not exist: /var/www/html/msadc
-fab7021f-c585-4cd2-8794-b9322e624ff8 | [Sun Jun 12 01:23:48 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/d
-c4fa598e-4dd5-44b8-8821-1bfce8d0495f | 10.147.22.89 - - [Fri Nov 04 14:23:26 2005] "GET /..%252f..%252fetc/passwd HTTP/1.1" 403 892 "-" "curl/7.68.0"
-c1604426-0d11-420f-b16a-9d278690cd47 | 192.168.45.101 - - [Fri Nov 04 20:27:15 2005] "GET /..%5c..%5c..%5cetc/passwd HTTP/1.1" 404 1234 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-e30e1759-8ab3-4f71-9c85-8c96d7943283 | [Mon Jun 27 21:18:30 2005] [error] [client 218.58.63.241] File does not exist: /var/www/html/scripts/..%5c..
-d3c33c3a-423f-4063-b145-0f39ba465f01 | [Fri Jun 17 04:54:59 2005] [error] [client 194.106.165.14] File does not exist: /var/www/html/scripts/..\xc1\x1c..
-c8c65f54-a98c-4c21-97fc-ffa5e06b4490 | 203.0.113.45 - - [Fri Nov 04 20:34:08 2005] "GET /..%2f..%2f..%2f..%2fboot.ini HTTP/1.1" 403 1245 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-a0e72434-ad76-4571-bc9b-1f787a81b0f4 | 10.147.22.89 - - [Fri Nov 04 14:23:14 2005] "GET /cmd.exe?c+dir HTTP/1.1" 404 512 "-" "python-requests/2.25.1"
-80eac81b-7fcd-492a-8658-1df5e303f5ef | 10.147.22.89 - - [Fri Nov 04 14:23:20 2005] "GET /..%2f..%2f..%2f..%2fboot.ini HTTP/1.1" 403 892 "-" "curl/7.68.0"
-eee5eda6-3da5-43c7-9a76-01aac8865ea7 | 203.0.113.45 - - [Fri Nov 04 20:31:48 2005] "GET /..%252f..%252f..%252fetc%252fpasswd HTTP/1.1" 400 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-0755dd07-37ed-40e6-860b-e7f069b7a687 | [Tue Jun 21 15:31:20 2005] [error] [client 69.218.26.212] File does not exist: /var/www/html/scripts/..%2f..
-35b8b57e-c230-4b6c-bf96-bf966d2d441b | [Mon Jun 20 09:32:12 2005] [error] [client 61.185.32.30] File does not exist: /var/www/html/scripts/..\xc1\x9c..
-0748c517-4c04-487c-ad11-e3d7a8392d85 | [Fri Jun 10 20:23:18 2005] [error] [client 210.22.201.118] File does not exist: /var/www/html/scripts/root.exe
-801ad7ac-5029-4c53-8a4b-1fa93c202fec | [Sat Jul 16 23:01:01 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/..%2f..
-203a1c69-bf9c-434b-9870-39d1e6395112 | 203.0.113.45 - - [Fri Nov 04 20:32:21 2005] "GET /?/cmd.exe HTTP/1.1" 404 623 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-b5c075db-78c4-458c-a0a1-017c6bfed35c | [Tue Jun 21 20:53:29 2005] [error] [client 218.27.150.162] File does not exist: /var/www/html/scripts/root.exe
-f54c94f6-9c7a-4ec6-a28e-80f0d5d6e673 | 203.0.113.45 - - [Fri Nov 04 20:31:33 2005] "GET /..%5c..%5c..%5cwindows%5cwin.ini HTTP/1.1" 400 512 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
-380fff42-4ee9-4db4-b3df-38c1327e8bdb | [Sun Jun 12 22:21:21 2005] [error] [client 68.251.32.120] File does not exist: /var/www/html/_vti_bin
-7a07dbdb-b909-416e-b7f2-23e0c36945cd | [Mon Jul 04 08:40:49 2005] [error] [client 212.217.69.154] File does not exist: /var/www/html/scripts/..\xc1\x1c..
-c8ee3b82-a522-4edd-8c43-716c642b9418 | 192.168.45.101 - - [Fri Nov 04 20:27:25 2005] "GET /..%2f..%2f..%2f..%2fboot.ini HTTP/1.1" 404 64 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-ae5607df-a66d-4fb1-b1b6-87b8ba7322e9 | 192.168.45.101 - - [Fri Nov 04 20:27:22 2005] "GET /cgi-bin/../../../etc/passwd HTTP/1.1" 404 128 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+9b6f770a-7f84-4ed7-91ed-a85a8265124e | 84.18.125.67 - - [Mon Nov 14 20:16:22 2005] "GET /..%c1%1c..%c1%1c/etc/passwd HTTP/1.1" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+ffa52dcd-12eb-4896-bcb3-873771834c00 | [Mon Jun 20 09:32:12 2005] [error] [client 61.185.32.30] File does not exist: /var/www/html/scripts/..\xc1\x9c..
+1b0e8883-541f-469e-9b33-eec72e8957b7 | [Thu Jun 16 22:49:22 2005] [error] [client 218.169.115.156] File does not exist: /var/www/html/msadc
+d38275ec-173c-4f2a-9236-44fa63465cc3 | [Fri Jun 10 21:02:56 2005] [error] [client 61.142.136.20] File does not exist: /var/www/html/MSADC
+bd916c23-d47b-4406-89d8-4fd98c53b228 | [Sat Jul 16 23:01:01 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/..%2f..
+e67b7b99-dfc5-44f1-9010-88add1a45525 | [Sat Jun 11 21:20:09 2005] [error] [client 218.87.132.28] File does not exist: /var/www/html/c
+62e39536-e904-44c8-9af9-6d24f8540307 | 84.18.125.67 - - [Mon Nov 14 20:16:02 2005] "GET /_vti_bin/ HTTP/1.1" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+a8ae234e-33f3-4c84-af02-170b88a89335 | [Mon Jul 04 08:40:49 2005] [error] [client 212.217.69.154] File does not exist: /var/www/html/scripts/..\xc1\x1c..
+3ea2fd4d-6ea8-4b8c-bff7-53ec5b559e19 | 182.66.33.11 - - [Mon Dec 12 16:16:04 2005] "GET /admin HTTP/1.0" 404 435 "-" "libwww-perl/5.800"
+b8ef4b4c-6fbb-4ea6-9f69-0e5687cee3db | 45.23.11.99 - - [Mon Dec 12 16:01:08 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 435 "-" "libwww-perl/5.800"
+7336155b-342d-45a0-afbd-830e11378c1d | 45.23.11.99 - - [Mon Dec 12 16:01:11 2005] "GET /cmd.exe?c+dir HTTP/1.0" 404 435 "-" "Nikto/2.1.3"
+8ddfd53b-9a02-405c-bd55-f7608ebcbdcb | 71.88.44.22 - - [Mon Dec 12 16:10:15 2005] "GET /cgi-bin/ HTTP/1.0" 404 435 "-" "curl/7.12.0"
+fbcca5fb-7a99-479e-8696-9c1151a8cadc | 203.148.76.91 - - [Sun Dec 18 14:23:26 2005] "GET /..%255c..%255c/etc/passwd HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+c2094fa3-e769-4040-91f0-498930315deb | [Tue Jun 21 20:53:29 2005] [error] [client 218.27.150.162] File does not exist: /var/www/html/scripts/root.exe
+1b399bbe-3e04-4f85-97ed-458ede9e8962 | 203.148.76.91 - - [Sun Dec 18 14:23:22 2005] "GET /cmd.exe?c+dir HTTP/1.0" 400 115 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+0dfb8a3f-70d8-4745-98fe-32b2247a7d43 | 203.148.76.91 - - [Sun Dec 18 14:23:17 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+52821c4e-d8fd-439b-b5a3-10a60446dead | [Tue Jul 12 22:50:49 2005] [error] [client 221.221.159.103] File does not exist: /var/www/html/scripts/..\xc1\x9c..
+48fccad1-a860-46bb-b019-4764766ec274 | 203.148.76.91 - - [Sun Dec 18 14:23:17 2005] "GET /scripts/root.exe HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+30d38b04-1b57-44fb-b7e5-3f1443401a09 | 198.29.163.44 - - [Sun Dec 18 14:23:27 2005] "GET /_vti_pvt/service.pwd HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+1c6a7c34-3e83-472a-8779-fd459f5dd954 | [Fri Jun 17 04:54:59 2005] [error] [client 194.106.165.14] File does not exist: /var/www/html/scripts/..\xc1\x1c..
+9ade5067-50ad-4b94-b40d-79525c84a321 | [Sun Jun 12 22:21:21 2005] [error] [client 68.251.32.120] File does not exist: /var/www/html/_vti_bin
+b51e264d-e1f4-46fe-8aff-eb63d6ee4d69 | [Tue Jun 28 05:39:37 2005] [error] [client 71.16.50.10] File does not exist: /var/www/html/scripts/..\xc0\xaf..
+d1cc7d85-c33b-4212-82ad-d281c0921a02 | 84.18.125.67 - - [Mon Nov 14 20:15:35 2005] "GET /..%c0%af..%c0%af/etc/passwd HTTP/1.0" 400 178 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+ba16af3e-4f11-4519-a747-c76b8364d022 | [Fri Jun 10 20:23:18 2005] [error] [client 210.22.201.118] File does not exist: /var/www/html/scripts/root.exe
+da12a5a5-de77-4b18-b241-89c205dcc2ff | 84.18.125.67 - - [Mon Nov 14 20:15:05 2005] "GET /scripts/root.exe HTTP/1.0" 404 232 "-" "Wget/1.9.4"
+b059f6f8-f91c-4026-a7bd-6b3bb5844b6a | 84.18.125.67 - - [Mon Nov 14 20:16:35 2005] "GET /..%5c..%5c/autodit.ini HTTP/1.1" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+f7a43b25-d09c-41c2-b61e-ae481f75c1ca | 203.148.76.91 - - [Sun Dec 18 14:23:22 2005] "GET /_vti_bin/ HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+5f00dcc9-1cc3-4702-a6b4-df9e92f0a5a7 | 182.66.33.11 - - [Mon Dec 12 16:01:10 2005] "GET /wp-admin/ HTTP/1.0" 404 435 "-" "DirBuster-1.0"
+b53dbd44-79bb-4ff9-9081-55a454d57a51 | 84.18.125.67 - - [Mon Nov 14 20:15:35 2005] "GET /cmd.exe?c+dir HTTP/1.0" 400 178 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+ce20d34c-12ae-43b6-b622-b147f4884e5e | [Sat Jul 16 22:59:42 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/scripts/root.exe
+3ff15fd0-e4de-438a-a0c6-3a232e2a35b3 | 45.23.11.99 - - [Mon Dec 12 16:16:03 2005] "GET /backup HTTP/1.0" 400 196 "-" "Wget/1.11"
+8d1beb86-4c0c-4a1f-ba20-ef0a0637185f | [Sat Jun 18 05:00:24 2005] [error] [client 81.66.182.131] File does not exist: /var/www/html/scripts/..\xc0\xaf..
+6df58b4e-aa35-4203-99e1-308bb1910e7e | [Mon Jun 20 20:15:23 2005] [error] [client 221.215.149.42] File does not exist: /var/www/html/scripts/..%5c..
+446ee574-ca0e-46d2-a484-f200b180e072 | [Tue Jun 21 15:31:20 2005] [error] [client 69.218.26.212] File does not exist: /var/www/html/scripts/..%2f..
+8d1e21a5-e9a1-45bb-a535-60e1b22bd27d | [Mon Jun 27 21:18:30 2005] [error] [client 218.58.63.241] File does not exist: /var/www/html/scripts/..%5c..
+a0afba0f-6c3e-49ca-9ac8-607dad38c511 | [Sun Jul 03 22:03:48 2005] [error] [client 218.26.162.216] File does not exist: /var/www/html/scripts/..%2f..
+11496440-365d-4994-8b35-9371886698c0 | [Sun Jun 12 01:23:48 2005] [error] [client 203.112.195.156] File does not exist: /var/www/html/d
+aa85b482-c638-4b4c-9753-f1d48e7b0564 | [Thu Jun 16 05:37:25 2005] [error] [client 220.176.190.155] File does not exist: /var/www/html/_mem_bin
+d564c251-a741-4e76-be85-a9084cfd05cc | 71.88.44.22 - - [Mon Dec 12 16:01:09 2005] "GET /admin/ HTTP/1.0" 404 435 "-" "Wget/1.11"
+68f65542-ea94-4246-9705-3a9812c0e2ea | 198.29.163.44 - - [Sun Dec 18 14:23:31 2005] "GET /c0%af/windows/system32/cmd.exe HTTP/1.0" 404 124 "-" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)"
+e7d42f3e-a8e7-46bd-ab65-04d0fea568a4 | [Sun Jun 12 13:55:56 2005] [error] [client 24.163.159.161] File does not exist: /var/www/html/scripts/..%5c..
+00ab7a91-0168-45b5-9b24-4c8bf1e6a310 | 84.18.125.67 - - [Mon Nov 14 20:15:35 2005] "GET /..%5c..%5c/etc/passwd HTTP/1.0" 404 232 "-" "Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1)"
